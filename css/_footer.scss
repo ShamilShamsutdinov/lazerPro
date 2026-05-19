@@ -1,0 +1,240 @@
+.footer {
+    width: 1920px;
+    padding-top: 94px;
+    padding-bottom: 78px;
+
+    &.white{
+        background: #242424;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+    }
+    &__left-list {
+        display: flex;
+        flex-direction: column;
+    }
+    &__left-item {
+        max-width: 276px;
+        &:not(:last-child){
+            margin-bottom: 42px;
+        }
+    }
+    &__text {
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #242424;
+        &.white{
+            color: #fff;
+        }
+    }
+    &__middle-list {
+        display: flex;
+        flex-direction: column;
+    }
+    &__middle-item {
+        &:not(:last-child){
+            margin-bottom: 35px;
+        }
+    }
+    &__logo-link {
+    }
+    &__policy {
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        text-decoration: underline;
+        text-decoration-skip-ink: none;
+        color: #242424;
+        &.white{
+            color: #fff;
+        }
+    }
+        
+    &__right-list {
+        display: flex;
+        flex-direction: column;
+    }
+    &__right-item {
+        max-width: 213px;
+        &:not(:last-child){
+            margin-bottom: 75px;
+        }
+    }
+    &__phone {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        a{
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            font-size: 16px;
+            color: #242424;
+        }
+
+
+    }
+
+    &__vk{
+        content: '';
+        position: absolute;
+        top: 0px;
+        left: -61px;
+
+    }
+
+    &__phone-link{
+        font-family: "Wix Madefor Display", sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        color: #fff;
+        margin-bottom: 4px;
+        &.white{
+            color: #fff;
+        }
+    }
+
+    
+    
+    &__franch {
+        position: relative;
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 120%;
+        color: #242424;
+
+        &.white{
+            color: #fff;
+        }
+
+        &::before{
+            content: '';
+            position: absolute;
+            top: 0px;
+            left: -61px;
+            width: 47px;
+            height: 39px;
+            background-image: url('../images/icon-f5.svg');
+            background-repeat: no-repeat;
+        }
+    }
+
+    @media screen and (max-width: 992px) {
+        &{
+            padding-top: 75px;
+            padding-bottom: 75px;
+        }
+
+        &__wrapper{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        &__left-list{
+            margin-right: 80px;
+            margin-bottom: 55px;
+        }
+
+        &__middle-list{
+            margin-bottom: 72px;
+        }
+
+        &__phone{
+            width: 200px;
+            padding-left: 60px;
+        }
+
+        &__vk{
+            left: -5px;
+        }
+
+        &__franch{
+            display: block;
+            width: 210px;
+            padding-left: 60px;
+
+            
+            &::before{
+                left: -5px;
+                
+            }
+        }
+
+    }
+
+    @media screen and (max-width: 768px) {
+        &{
+            padding-top: 75px;
+            padding-bottom: 75px;
+        }
+
+        &__wrapper{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__left-list{
+            margin-right: 0px;
+            margin-bottom: 55px;
+        }
+
+        &__middle-list{
+            margin-bottom: 72px;
+        }
+
+        &__middle-item {
+            &:not(:last-child){
+                margin-bottom: 25px;
+            }
+        }
+
+        &__right-item {
+            max-width: 213px;
+            &:not(:last-child){
+                margin-bottom: 49px;
+            }
+        }
+
+        &__phone{
+            width: 200px;
+            padding-left: 60px;
+        }
+
+        &__vk{
+            left: -5px;
+        }
+
+        &__franch{
+            display: block;
+            width: 210px;
+            padding-left: 60px;
+
+            
+            &::before{
+                left: -5px;
+                
+            }
+        }
+
+    }
+
+    @media screen and (max-width: 500px) {
+        &__wrapper{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+
+    }
+}
+
+.callback.white{
+    color: #fff;
+}

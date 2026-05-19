@@ -1,0 +1,109 @@
+.modal-final{
+    display: none;
+    position: relative;
+    z-index: 100;
+  
+  &__overlay::after{
+     content: '';
+     top: -210px;
+     right: -7px; 
+     position: relative;
+     width: 24px;
+     height: 22px;
+    //  background-image: url('../images/modal-close.svg');
+     background-repeat: no-repeat;
+     z-index: 50;
+     cursor: pointer;
+  
+  }
+  
+  &__overlay{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    opacity: 0;
+    display: none;
+    transition: all 0.3 ease-in-out;
+    z-index: 50;
+  }
+  
+  &__content{
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      background: #ffffff;
+      width: 870px;
+      padding: 40px;
+      overflow: initial;
+      display: none;
+      z-index: 100;
+      padding: 68px 87px 90px 60px;
+      border-radius: 20px;
+
+  }
+  
+  &__content::before{
+      content: '';
+      position: absolute;
+      width: 395px;
+      height: 302px;
+      bottom: -19px;
+      left: -6px;
+    //   background-image: url('../images/modal-bj-partners.webp');
+      background-repeat: no-repeat;
+      border-radius: 0px 0px 0px 160px;
+      z-index: 100;
+      
+      
+  }
+  
+  &-visible{
+      display: block;
+  }
+  
+  &__content-visible{
+      display: flex;
+  }
+  
+  &__overlay-visible{
+      opacity: 1;
+      /* visibility: visible; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.3 ease-in-out;
+  }
+
+  @media screen and (max-width: 992px) {
+    &__content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 520px;
+        padding: 20px;
+    }
+
+  }
+  
+  @media screen and (max-width: 768px) {
+      .modal-final{
+          display: none;
+      }
+
+      &__content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 348px;
+        padding: 20px;
+      }
+  }
+}

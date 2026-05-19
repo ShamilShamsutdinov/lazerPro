@@ -1,0 +1,357 @@
+.success {
+    position: relative;
+    padding-top: 150px;
+    padding-bottom: 152px;
+    background-image: url('../images/success__bg.jpg');
+    background-repeat: no-repeat;
+
+    &::before{
+        content: '';
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.8);
+        background-size: cover;
+        z-index: 1;
+    }
+
+    &::after{
+        content: '';
+        position: absolute;
+        bottom: 0px;
+        left: 77px;
+        width: 704px;
+        height: 849px;
+        background-image: url('../images/success__img.png');
+        background-repeat: no-repeat;
+        z-index: 4;
+
+    }
+
+    &__bg-svg-1{
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        z-index: 4;
+    }
+
+    &__bg-svg-2{
+        position: absolute;
+        right: 0px;
+        top: 0px;
+        z-index: 3;
+    }
+
+
+    &__wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        z-index: 6;
+    }
+
+    &__content{
+        position: relative;
+        max-width: 812px;
+        z-index: 9;
+    }
+
+    &__title {
+        position: relative;
+        max-width: 780px;
+        line-height: 123%;
+        color: #fff;
+        margin-bottom: 52px;
+        span{
+            color: #fff097;
+        }
+    }
+    &__card {
+        max-width: 696px;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        border-radius: 20px;
+        backdrop-filter: blur(43.79999923706055px);
+        background: rgba(0, 0, 0, 0.13);
+        padding: 28px 42px 28px 30px;
+        margin-bottom: 52px;
+    }
+    &__text {
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 122%;
+        color: #fff;
+    }
+    &__btn {
+        padding: 32px 48px;
+        &::before{
+            content: " ";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            translate: -50% -50%;
+            display: inline-block;
+            aspect-ratio: 1;
+            width: 0;
+            opacity: 0;
+            border: 20px solid #ffffff94;
+            border-radius: 50%;
+            -webkit-transition: border 0.5s ease;
+            -o-transition: border 0.5s ease;
+            transition: border 0.5s ease;
+            -webkit-animation: ani 4s ease infinite;
+            animation: ani 4s ease infinite;
+        }
+        
+        &:hover::after{
+            content: '';
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        &:active::after{
+            content: '';
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            background: rgba(0, 0, 0, 0.2);
+        }
+    }
+
+    @media screen and (max-width: 1750px) {
+       &{
+          
+            &::after{
+                opacity: 0.7;
+
+            }
+       }
+
+        
+    }
+
+    @media screen and (max-width: 1340px) {
+        &{
+            position: relative;
+            padding-top: 75px;
+            padding-bottom: 75px;
+            background-image: url('../images/success__bg.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            &::before{
+                content: '';
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.8);
+                background-size: cover;
+                z-index: 1;
+            }
+        
+            &::after{
+                content: '';
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                width: 100%;
+                height: 100%;
+                background-image: url('../images/success__bg-mask-mobile.png');
+                background-repeat: no-repeat;
+                background-size: cover;
+                z-index: 6;
+                
+        
+            }
+        }
+
+        &__bg-svg-1{
+            display: none;
+        }
+    
+        &__bg-svg-2{
+           display: none;
+        }
+
+        &__wrapper{
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 8;
+            &::after{
+                content: '';
+                position: absolute;
+                bottom: -75px;
+                left: 265px;
+                width: 452px;
+                height: 544px;
+                background-image: url('../images/success__img.png');
+                background-repeat: no-repeat;
+                background-size: contain;
+                z-index: 6;
+                
+        
+            }
+        }
+
+        &__content{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__title{
+            font-size: 32px;
+            margin-bottom: 29px;
+        }
+
+        &__card {
+            max-width: 696px;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            border-radius: 20px;
+            backdrop-filter: blur(43.79999923706055px);
+            background: rgba(0, 0, 0, 0.13);
+            padding: 29px 55px 29px 29px;
+            margin-bottom: 401px;
+        }
+
+        &__text {
+            max-width: 100%;
+            font-size: 16px;
+            br{
+                display: none;
+            }
+            
+        }
+    }
+
+    @media screen and (max-width: 992px) {
+        &__wrapper{
+            position: relative;
+            z-index: 8;
+            &::after{
+                content: '';
+                position: absolute;
+                bottom: -75px;
+                left: 131px;
+                width: 452px;
+                height: 544px;
+                background-image: url('../images/success__img.png');
+                background-repeat: no-repeat;
+                background-size: contain;
+                z-index: 6;
+                
+        
+            }
+        }
+
+       
+    }
+
+
+    @media screen and (max-width: 768px) {
+        &{
+            position: relative;
+            padding-top: 75px;
+            padding-bottom: 75px;
+            background-image: url('../images/success__bg-mobile.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            &::before{
+                content: '';
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.8);
+                background-size: cover;
+                z-index: 1;
+            }
+        
+            &::after{
+                content: '';
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                width: 100%;
+                height: 100%;
+                background-image: url('../images/success__bg-mask-mobile.png');
+                background-repeat: no-repeat;
+                background-size: cover;
+                z-index: 6;
+                
+        
+            }
+        }
+
+
+        &__wrapper{
+            position: relative;
+            z-index: 8;
+            &::after{
+                content: '';
+                position: absolute;
+                bottom: -75px;
+                left: 32px;
+                width: 452px;
+                height: 544px;
+                background-image: url('../images/success__img.png');
+                background-repeat: no-repeat;
+                background-size: contain;
+                z-index: 6;
+                
+        
+            }
+        }
+
+        &__content{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+    }
+
+    @media screen and (max-width: 500px) {
+
+        &__wrapper{
+            position: relative;
+            z-index: 8;
+            &::after{
+                content: '';
+                position: absolute;
+                bottom: -75px;
+                left: -50px;
+                width: 452px;
+                height: 544px;
+                background-image: url('../images/success__img.png');
+                background-repeat: no-repeat;
+                background-size: contain;
+                z-index: 6;
+                
+        
+            }
+        }
+
+        &__title{
+            font-size: 30px;
+            margin-bottom: 29px;
+        }
+
+    }
+}
+

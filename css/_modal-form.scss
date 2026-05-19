@@ -1,0 +1,132 @@
+.modal-form {
+ 
+
+&__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+&__input-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 37px;
+}
+
+&__input {
+  width: 300px;
+  padding: 20px 9px 20px 33px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 14px;
+}
+
+&__input::placeholder{
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 160%;
+  color: #939DAA;
+}
+
+
+&__label {
+  position: relative;
+}
+
+&__label-phone::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  width: 20px;
+  height: 20px;
+  background-image: url('../images/phone-modal.svg');
+  background-repeat: no-repeat;
+}
+
+&__label-mail::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  width: 20px;
+  height: 20px;
+  background-image: url('../images/modal-avatar.svg');
+  background-repeat: no-repeat;
+}
+&__label-name::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  width: 20px;
+  height: 20px;
+  background-image: url('../images/modal-mail.svg');
+  background-repeat: no-repeat;
+}
+
+&__btn {
+  background: linear-gradient(86.34deg, #D014EF 0.44%, #85049A 99.61%);
+  box-shadow: 0px 3px 0px #AF0DC9;
+  border-radius: 20px;
+  border: none;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 160%;
+  color: var(--white);
+  min-height: 57px;
+  padding: 0px 15px 0px 15px;
+  width: 300px;
+  cursor: pointer;
+}
+
+&__btn:hover {
+  background: linear-gradient(86.34deg, #D014EF 0.44%, #85049A 99.61%);
+  box-shadow: 0px 18px 35px rgba(175, 13, 201, 0.5), 0px 3px 0px #AF0DC9, inset 0px -4px 10px #D746EF, inset 0px 4px 7px #D746EF;
+  border-radius: 20px;
+  
+}
+
+&__btn:active { 
+  background: #CB13E9;
+  box-shadow: 0px 3px 0px #AF0DC9, 0px 18px 35px rgba(175, 13, 201, 0.5);
+  border-radius: 20px;
+  
+}
+
+&__confirm {
+  position: relative;
+  max-width: 267px;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 13px;
+  color: var(--white);
+  opacity: 0.2;
+}
+
+&__confirm::before{
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -7px;
+  left: -27px;
+  background-image: url('../images/modal-confirm.svg');
+  background-repeat: no-repeat;
+  z-index: 10;
+}
+
+&__confirm a {
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 13px;
+  color: var(--white);
+  opacity: 0.2;
+}
+
+}

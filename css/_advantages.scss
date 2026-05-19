@@ -1,0 +1,270 @@
+.advantages {
+    display: flex;
+    justify-content: center;
+    &__card {
+        position: relative;
+        width: 1651px;
+        height: 685px;
+        display: block;
+        box-shadow: 0 0 103px 0 rgba(0, 0, 0, 0.15);
+        background: #fff;
+        border-radius: 20px;
+        padding: 100px 0px 0px 0px;
+        margin-left: 49px;
+        
+
+
+    }
+
+    &__img{
+        position: absolute;
+        width: 939px;
+        height: 100%;
+        top: 0px;
+        left: 0px;
+        z-index: 1;
+    }
+
+    &__img-mobile{
+        display: none;
+    }
+    
+    &__content {
+        position: relative;
+        display: flex;
+        align-items: flex-start;
+        z-index: 6;
+    }
+    &__title {
+        max-width: 762px;
+        line-height: 123%;
+        color: #242424;
+        margin-right: 41px;
+        span{
+            color: #ff4eb3;
+        }
+    }
+    &__custom-scrollbar {
+        position: relative;
+        height: 530px;
+        position: relative;
+        overflow-y: scroll;
+        direction: rtl;
+        z-index: 6;
+
+          
+        &::-webkit-scrollbar {
+            width: 5px;
+            height: 530px;
+        }
+        
+        &::-webkit-scrollbar-track {
+            position: absolute;
+            border-radius: 46px;
+            width: 5px;
+            height: 530px;
+            top: 0px;
+            left: 0px;
+            background: rgba(0, 0, 0, 0.21);
+        }
+        
+        &::-webkit-scrollbar-thumb {
+            border-radius: 46px;
+            width: 5px;
+            height: 74px;
+            background: #656565;
+         
+        }
+    }
+    &__list {
+        position: relative;
+        overflow: visible;
+        height: 685px;
+        padding-left: 63px;
+        z-index: 6;
+        
+    }
+    &__item {
+        display: flex;
+        flex-direction: column;
+        max-width: 356px;
+        margin-bottom: 65px;
+    }
+    &__item-title {
+        text-align: left;
+        font-family: "Bluecurve", sans-serif;
+        font-weight: 700;
+        font-size: 30px;
+        color: #242424;
+        margin-bottom: 13px;
+    }
+    &__info {
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 142%;
+        color: #242424;
+    }
+
+    @media screen and (max-width: 1720px) {
+        &__title{
+            max-width: 700px;
+            margin-bottom: 50px;
+            margin-right: 0px;
+        }
+        &__content{
+            display: flex;
+            align-items: flex-start;
+          
+        }
+
+        &__card{
+            width: 1100px;
+            padding: 50px;
+        }
+
+        &__img{
+            width: 800px;
+            opacity: 0.7;
+        }
+    }
+
+    @media screen and (max-width: 1340px) {
+        &__title{
+            max-width: 100%;
+            margin-bottom: 50px;
+        }
+        &__content{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        
+        }
+
+        &__card{
+            width: 800px;
+            padding: 50px;
+        }
+
+        &__img{
+            width: 800px;
+            opacity: 0.7;
+        }
+    }
+
+
+    @media screen and (max-width: 992px) {
+        &__card {
+            position: relative;
+            width: 680px;
+            height: 100%;
+            display: block;
+            box-shadow: 0 0 103px 0 rgba(0, 0, 0, 0.15);
+            background: #fff;
+            border-radius: 20px;
+            padding: 75px 0px 0px 0px;
+            margin-left: 0px;
+            z-index: 6;
+        }
+
+        &__img{
+            display: none;
+        }
+
+        &__img-mobile{
+            display: block;
+            width: 100%;
+        }
+
+        &__content {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            z-index: 2;
+            
+        }
+
+        &__title{
+            margin-left: 0px;
+            margin-bottom: 45px;
+        }
+
+        &__custom-scrollbar {
+            height: 100%;
+            position: relative;
+            overflow-y: hidden;
+            direction: rtl;
+    
+        }
+
+        &__list {
+            height: 100%;
+            padding-left: 0px;
+            margin-bottom: 22px;
+            
+        }
+        &__item {
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            max-width: 100%;
+            margin-bottom: 36px;
+            &:last-child{
+                margin-bottom: 0px;
+            }
+        }
+        &__item-title {
+            br{
+                display: none;
+            }
+        }
+        
+    }
+     
+    @media screen and (max-width: 768px) {
+        &__card {
+            width: 437px;
+           
+        }
+
+        &__item-title {
+            max-width: 264px;
+            font-size: 20px;
+            text-align: left;
+            br{
+                display: none;
+            }
+        }
+        &__info {
+            font-size: 16px;
+        }
+
+        
+        &__content {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            z-index: 2;
+           
+        }
+    }
+
+   
+
+    @media screen and (max-width: 500px) {
+        &{
+            padding-top: 28px;
+        }
+
+        &__content {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            z-index: 2;
+        }
+    }
+}

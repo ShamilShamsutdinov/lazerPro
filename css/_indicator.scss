@@ -1,0 +1,239 @@
+.indicator {
+    position: relative;
+    padding-top: 150px;
+    padding-bottom: 498px;
+    background-image: url('../images/indicator__bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &::before{
+       content: '';
+       position: absolute;
+       width: 100%;
+       height: 100%;
+       left: 0px;
+       top: 17px;
+       background-image: url('../images/indicator__bg-img.png');
+       background-repeat: no-repeat;
+    }
+
+    &__wrapper {
+        position: relative;
+    }
+    &__title {
+        max-width: 698px;
+        line-height: 119%;
+        color: #242424;
+        margin-bottom: 49px;
+        span{
+            color: #ff4eb3;
+        }
+    }
+    &__list {
+        max-width: 580px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    &__item {
+        width: 280px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        &:not(:last-child){
+            margin-bottom: 44px;
+        }
+
+        &:nth-child(2n + 1){
+          margin-right: 20px;
+          
+        }
+    }
+    &__item-title {
+        font-family: "Bluecurve", sans-serif;
+        font-weight: 700;
+        font-size: 38px;
+        line-height: 123%;
+        text-transform: uppercase;
+        text-align: right;
+        color: #242424;
+        margin-bottom: 7px;
+    }
+    &__text {
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        text-align: left;
+        color: #242424;
+    }
+    &__card {
+        position: absolute;
+        left: 23%;
+        bottom: -205px;
+        max-width: 374px;
+        background: linear-gradient(135deg, #906af1 0%, #7740bc 100%);
+        border-radius: 20px;
+        padding: 35px;
+    }
+    &__card-title {
+        font-family: "Bluecurve", sans-serif;
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 119%;
+        color: #fff;
+        margin-bottom: 18px;
+    }
+    &__card-text {
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #fff;
+    }
+
+    @media screen and (max-width: 992px) {
+        &__card{
+            left: 30%;
+            bottom: -210px;
+        }
+    }
+    
+
+    @media screen and (max-width: 768px) {
+        &{
+            position: relative;
+            padding-top: 75px;
+            padding-bottom: 75px;
+            background-image: none;
+            &::before{
+               display: none;
+            }
+        
+        }
+
+        &__wrapper{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__title{
+            text-align: center;
+        }
+
+        &__card{
+            position: relative;
+            padding: 27px 27px 44px 27px;
+            left: 0;
+            bottom: 0;
+
+        }
+
+        &__list {
+            max-width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 35px;
+        }
+
+        &__item{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            
+            &:not(:last-child){
+                margin-bottom: 30px;
+            }
+
+            &:nth-child(2n + 1){
+                margin-right: 0px;
+            }
+        }
+
+        &__item-title {
+            font-size: 25px;
+        }
+        &__text {
+            font-size: 16px;
+            text-align: center;
+            
+        }
+
+        &__card-title {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+       
+    }
+
+    @media screen and (max-width: 500px) {
+        &{
+            position: relative;
+            padding-top: 75px;
+            padding-bottom: 75px;
+            background-image: none;
+            &::before{
+               display: none;
+            }
+        
+        }
+
+        &__wrapper{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__title{
+            text-align: center;
+        }
+
+        &__card{
+            position: relative;
+            padding: 27px 27px 44px 27px;
+            left: 0;
+            bottom: 0;
+
+        }
+
+        &__list {
+            max-width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 35px;
+        }
+
+        &__item{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            
+            &:not(:last-child){
+                margin-bottom: 30px;
+            }
+
+            &:nth-child(2n + 1){
+                margin-right: 0px;
+            }
+        }
+
+        &__item-title {
+            font-size: 25px;
+        }
+        &__text {
+            font-size: 16px;
+            text-align: center;
+            
+        }
+
+        &__card-title {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+       
+    }
+}
+
